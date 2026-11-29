@@ -26,22 +26,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:cadc-10035@cadc2ical
-DTSTAMP:20260715T182238Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261030
-SUMMARY:Probing the Circumstellar and Interstellar Medium with Multi-Wave
- length Observations and Transients
-LOCATION:Tokyo Waseda University
-URL:https://denisburgarella-flpou.wordpress.com/18-2/
-DESCRIPTION:CADC meeting #10035\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
- c.ca/meetings/10035\nMeeting website: https://denisburgarella-flpou.word
- press.com/18-2/
-X-CADC-MEETING-NUMBER:10035
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:cadc-10040@cadc2ical
 DTSTAMP:20260719T013646Z
 DTSTART;VALUE=DATE:20261027
