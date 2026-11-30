@@ -9,40 +9,6 @@ X-WR-CALDESC:International astronomy meetings mirrored from the CADC RSS
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:cadc-9986@cadc2ical
-DTSTAMP:20260418T155958Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261031
-SUMMARY:LAPIS 2026: Local volume cosmology: constraints on dark matter pr
- operties in the era of GAIA\, LSST\, and S4 probes.
-LOCATION:FCAG de la Universidad Nacional de La Plata \, La Plata\, Argent
- ina.
-URL:https://congresos.unlp.edu.ar/xiilapis2026/
-DESCRIPTION:CADC meeting #9986\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.gc
- .ca/meetings/9986\nMeeting website: https://congresos.unlp.edu.ar/xiilap
- is2026/
-X-CADC-MEETING-NUMBER:9986
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:cadc-10040@cadc2ical
-DTSTAMP:20260719T013646Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261031
-SUMMARY:The 8th International Conference on Particle Physics and Astrophy
- sics (ICPPA-2026)
-LOCATION:Sevastopol Hotel Complex\, 1A Bolshaya Yushunskaya Street\, Mosc
- ow\, Russia
-URL:https://indico.particle.mephi.ru/e/ICPPA2026
-DESCRIPTION:CADC meeting #10040\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
- c.ca/meetings/10040\nMeeting website: https://indico.particle.mephi.ru/e
- /ICPPA2026
-X-CADC-MEETING-NUMBER:10040
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:cadc-10015@cadc2ical
 DTSTAMP:20260603T004847Z
 DTSTART;VALUE=DATE:20261101
