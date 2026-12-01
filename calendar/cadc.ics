@@ -897,6 +897,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cadc-10150@cadc2ical
+DTSTAMP:20261130T153934Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270312
+SUMMARY:Building Bridges Between Massive Stars and Supernovae
+LOCATION:KITP\, Santa Barbara\, USA
+URL:https://forms.gle/oBEHrJT1VeUimAi27
+DESCRIPTION:CADC meeting #10150\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
+ c.ca/meetings/10150\nMeeting website: https://forms.gle/oBEHrJT1VeUimAi2
+ 7
+X-CADC-MEETING-NUMBER:10150
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cadc-10137@cadc2ical
 DTSTAMP:20261102T214300Z
 DTSTART;VALUE=DATE:20270308
@@ -1161,6 +1176,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cadc-10151@cadc2ical
+DTSTAMP:20261130T185255Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270417
+SUMMARY:10 Years of GRAVITY at VLTI
+LOCATION:UDP auditorium\, Santiago\, Chile
+URL:https://www.eso.org/sci/meetings/2027/GRAVITY10.html
+DESCRIPTION:CADC meeting #10151\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
+ c.ca/meetings/10151\nMeeting website: https://www.eso.org/sci/meetings/2
+ 027/GRAVITY10.html
+X-CADC-MEETING-NUMBER:10151
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cadc-10020@cadc2ical
 DTSTAMP:20260831T155038Z
 DTSTART;VALUE=DATE:20270412
@@ -1263,6 +1293,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cadc-10152@cadc2ical
+DTSTAMP:20261130T185354Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270508
+SUMMARY:Stellar Substructure in the Milky Way across Time
+LOCATION:ESO Santiago\, Chile
+URL:https://www.eso.org/sci/meetings/2027/StellarSubstructure.html
+DESCRIPTION:CADC meeting #10152\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
+ c.ca/meetings/10152\nMeeting website: https://www.eso.org/sci/meetings/2
+ 027/StellarSubstructure.html
+X-CADC-MEETING-NUMBER:10152
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cadc-10028@cadc2ical
 DTSTAMP:20260625T190101Z
 DTSTART;VALUE=DATE:20270503
@@ -1275,6 +1320,22 @@ DESCRIPTION:CADC meeting #10028\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
  c.ca/meetings/10028\nMeeting website: https://www.munich-iapbp.de/activi
  ties/activities-2027/solar-system
 X-CADC-MEETING-NUMBER:10028
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cadc-10155@cadc2ical
+DTSTAMP:20261201T162524Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270508
+SUMMARY:COST Action PLANETS - "The Birth of Solar Systems" - Wrap-up Meet
+ ing
+LOCATION:La Palma Princess Hotel\, La Palma\, Canary Islands\, Spain
+URL:https://sites.google.com/view/planets-wrap-up-meeting
+DESCRIPTION:CADC meeting #10155\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
+ c.ca/meetings/10155\nMeeting website: https://sites.google.com/view/plan
+ ets-wrap-up-meeting
+X-CADC-MEETING-NUMBER:10155
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1366,6 +1427,36 @@ DESCRIPTION:CADC meeting #9988\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.gc
  .ca/meetings/9988\nMeeting website: https://fys.kuleuven.be/ster/events/
  conferences/2027/solvay-torino-workshop
 X-CADC-MEETING-NUMBER:9988
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cadc-10153@cadc2ical
+DTSTAMP:20261130T185439Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270528
+SUMMARY:Weaving the Cosmic Web: Large-Scale Structure and Galaxy Formatio
+ n at High Redshift
+LOCATION:ESO Santiago\, Chile
+URL:https://www.eso.org/sci/meetings/2027/WeavingtheCosmicWeb.html
+DESCRIPTION:CADC meeting #10153\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
+ c.ca/meetings/10153\nMeeting website: https://www.eso.org/sci/meetings/2
+ 027/WeavingtheCosmicWeb.html
+X-CADC-MEETING-NUMBER:10153
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cadc-10154@cadc2ical
+DTSTAMP:20261130T190833Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270605
+SUMMARY:Escape of Lyman radiation from galactic labyrinths
+LOCATION:Kolymbari\, Crete\, Greece
+URL:https://photonescape.org
+DESCRIPTION:CADC meeting #10154\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
+ c.ca/meetings/10154\nMeeting website: https://photonescape.org
+X-CADC-MEETING-NUMBER:10154
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1941,16 +2032,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cadc-9910@cadc2ical
-DTSTAMP:20261104T150933Z
+DTSTAMP:20261201T162348Z
 DTSTART;VALUE=DATE:20270906
 DTEND;VALUE=DATE:20270911
 SUMMARY:Potsdam Thinkshop: Clouds over the Havel (XMC-IV)
 LOCATION:Leibniz Institute for Astrophysics Potsdam (AIP)
-URL:https://meetings.aip.de/event/15/overview
+URL:https://meetings.aip.de/e/thinkshop-magellanic-clouds
 DESCRIPTION:CADC meeting #9910\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.gc
- .ca/meetings/9910\nMeeting website: https://meetings.aip.de/event/15/ove
- rview
+ .ca/meetings/9910\nMeeting website: https://meetings.aip.de/e/thinkshop-
+ magellanic-clouds
 X-CADC-MEETING-NUMBER:9910
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cadc-10111@cadc2ical
+DTSTAMP:20261201T162423Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270911
+SUMMARY:Quasars and AGN: Past\, Present and Future Conference in Memory o
+ f Paul Hewitt
+LOCATION:Institute of Astronomy\, University of Cambridge\, UK
+URL:https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10111
+DESCRIPTION:CADC meeting #10111\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
+ c.ca/meetings/10111
+X-CADC-MEETING-NUMBER:10111
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1979,20 +2085,6 @@ URL:https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10104
 DESCRIPTION:CADC meeting #10104\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
  c.ca/meetings/10104
 X-CADC-MEETING-NUMBER:10104
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:cadc-10111@cadc2ical
-DTSTAMP:20261014T142103Z
-DTSTART;VALUE=DATE:20270906
-DTEND;VALUE=DATE:20270911
-SUMMARY:Quasars and AGN: past\, present\, and future
-LOCATION:Institute of Astronomy\, University of Cambridge\, UK
-URL:https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10111
-DESCRIPTION:CADC meeting #10111\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
- c.ca/meetings/10111
-X-CADC-MEETING-NUMBER:10111
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
