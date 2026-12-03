@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:41:15+00:00",
+  "generated_at": "2026-12-03T03:52:08+00:00",
   "meetings": [
     {
       "number": "7355",
@@ -1920,6 +1920,16 @@
       "website": "https://sites.google.com/view/planets-wrap-up-meeting",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10155",
       "pub_date": "2026-12-01T16:25:24Z"
+    },
+    {
+      "number": "10156",
+      "title": "Testing Gravity 2027",
+      "start_date": "2027-01-27",
+      "end_date": "2027-01-30",
+      "location": "SFU Harbour Centre, Vancouver, BC",
+      "website": "https://www.sfu.ca/physics/cosmology/TestingGravity2027/",
+      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10156",
+      "pub_date": "2026-12-02T18:12:01Z"
     }
   ]
 }
