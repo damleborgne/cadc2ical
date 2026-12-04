@@ -1279,6 +1279,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cadc-10157@cadc2ical
+DTSTAMP:20261203T180424Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270501
+SUMMARY:ACME Optical Instrumentation School
+LOCATION:Asiago Astrophysical Observatory (Italy)
+URL:https://acme-instru.sciencesconf.org/?lang=en
+DESCRIPTION:CADC meeting #10157\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
+ c.ca/meetings/10157\nMeeting website: https://acme-instru.sciencesconf.o
+ rg/?lang=en
+X-CADC-MEETING-NUMBER:10157
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cadc-10019@cadc2ical
 DTSTAMP:20260727T152404Z
 DTSTART;VALUE=DATE:20270426
