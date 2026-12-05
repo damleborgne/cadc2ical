@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:15:25+00:00",
+  "generated_at": "2026-12-05T13:23:49+00:00",
   "meetings": [
     {
       "number": "7355",
@@ -1937,9 +1937,29 @@
       "start_date": "2027-04-21",
       "end_date": "2027-04-30",
       "location": "Asiago Astrophysical Observatory (Italy)",
-      "website": "https://acme-instru.sciencesconf.org/?lang=en",
+      "website": "https://acme-instru.sciencesconf.org",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10157",
-      "pub_date": "2026-12-03T18:04:24Z"
+      "pub_date": "2026-12-04T15:36:51Z"
+    },
+    {
+      "number": "10158",
+      "title": "UK & Ireland Discs Meeting",
+      "start_date": "2027-07-05",
+      "end_date": "2027-07-07",
+      "location": "Trinity College Dublin, Dublin, Ireland",
+      "website": "https://ukidiscs.github.io/discs2027/",
+      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10158",
+      "pub_date": "2026-12-04T15:37:37Z"
+    },
+    {
+      "number": "10159",
+      "title": "Rubin2036-II: The Road to Astro2030",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-11",
+      "location": "Tucson, Arizona",
+      "website": "https://noirlab.edu/science/events/websites/rubin2036-ii",
+      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10159",
+      "pub_date": "2026-12-04T22:36:39Z"
     }
   ]
 }

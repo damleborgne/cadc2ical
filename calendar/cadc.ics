@@ -973,6 +973,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cadc-10159@cadc2ical
+DTSTAMP:20261204T223639Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:Rubin2036-II: The Road to Astro2030
+LOCATION:Tucson\, Arizona
+URL:https://noirlab.edu/science/events/websites/rubin2036-ii
+DESCRIPTION:CADC meeting #10159\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
+ c.ca/meetings/10159\nMeeting website: https://noirlab.edu/science/events
+ /websites/rubin2036-ii
+X-CADC-MEETING-NUMBER:10159
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cadc-10077@cadc2ical
 DTSTAMP:20260928T164637Z
 DTSTART;VALUE=DATE:20270312
@@ -1280,15 +1295,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cadc-10157@cadc2ical
-DTSTAMP:20261203T180424Z
+DTSTAMP:20261204T153651Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270501
 SUMMARY:ACME Optical Instrumentation School
 LOCATION:Asiago Astrophysical Observatory (Italy)
-URL:https://acme-instru.sciencesconf.org/?lang=en
+URL:https://acme-instru.sciencesconf.org
 DESCRIPTION:CADC meeting #10157\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
  c.ca/meetings/10157\nMeeting website: https://acme-instru.sciencesconf.o
- rg/?lang=en
+ rg
 X-CADC-MEETING-NUMBER:10157
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1833,6 +1848,21 @@ DESCRIPTION:CADC meeting #10118\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
  c.ca/meetings/10118\nMeeting website: https://astro.dur.ac.uk/conference
  s/vam2027/agn
 X-CADC-MEETING-NUMBER:10118
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cadc-10158@cadc2ical
+DTSTAMP:20261204T153737Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270708
+SUMMARY:UK & Ireland Discs Meeting
+LOCATION:Trinity College Dublin\, Dublin\, Ireland
+URL:https://ukidiscs.github.io/discs2027/
+DESCRIPTION:CADC meeting #10158\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
+ c.ca/meetings/10158\nMeeting website: https://ukidiscs.github.io/discs20
+ 27/
+X-CADC-MEETING-NUMBER:10158
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
