@@ -101,21 +101,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:cadc-10042@cadc2ical
-DTSTAMP:20260730T015046Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261106
-SUMMARY:The Schmidt Observatory System Science Symposium
-LOCATION:Florence\, Italy
-URL:https://symposium.schmidtobservatorysystem.org/
-DESCRIPTION:CADC meeting #10042\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
- c.ca/meetings/10042\nMeeting website: https://symposium.schmidtobservato
- rysystem.org/
-X-CADC-MEETING-NUMBER:10042
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:cadc-9942@cadc2ical
 DTSTAMP:20260407T170608Z
 DTSTART;VALUE=DATE:20261109
