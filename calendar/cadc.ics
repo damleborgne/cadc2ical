@@ -9,22 +9,6 @@ X-WR-CALDESC:International astronomy meetings mirrored from the CADC RSS
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:cadc-10015@cadc2ical
-DTSTAMP:20260603T004847Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261108
-SUMMARY:12th KIAS Workshop on Cosmology and Structure Formation
-LOCATION:Korea Institute for Advanced Study (KIAS)\, Seoul\, Republic of 
- Korea
-URL:https://symposia.kias.re.kr/cosmology2026
-DESCRIPTION:CADC meeting #10015\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
- c.ca/meetings/10015\nMeeting website: https://symposia.kias.re.kr/cosmol
- ogy2026
-X-CADC-MEETING-NUMBER:10015
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:cadc-9942@cadc2ical
 DTSTAMP:20260407T170608Z
 DTSTART;VALUE=DATE:20261109
