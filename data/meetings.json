@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:31:55+00:00",
+  "generated_at": "2026-12-09T17:57:02+00:00",
   "meetings": [
     {
       "number": "7355",
@@ -1537,9 +1537,9 @@
       "start_date": "2027-09-06",
       "end_date": "2027-09-10",
       "location": "Institute of Astronomy, University of Cambridge, UK",
-      "website": "",
+      "website": "https://www.ast.cam.ac.uk/events/quasars-and-agn-past-present-and-future",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10111",
-      "pub_date": "2026-12-01T16:24:23Z"
+      "pub_date": "2026-12-08T18:40:57Z"
     },
     {
       "number": "10112",
@@ -1960,6 +1960,36 @@
       "website": "https://noirlab.edu/science/events/websites/rubin2036-ii",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10159",
       "pub_date": "2026-12-04T22:36:39Z"
+    },
+    {
+      "number": "10160",
+      "title": "EAS 2028",
+      "start_date": "2028-07-03",
+      "end_date": "2028-07-07",
+      "location": "To be announced at EAS 2027",
+      "website": "",
+      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10160",
+      "pub_date": "2026-12-08T18:40:04Z"
+    },
+    {
+      "number": "10161",
+      "title": "Beautiful Chaos in the Galactic Center",
+      "start_date": "2028-06-26",
+      "end_date": "2028-06-30",
+      "location": "Montreal, Quebec, Canada",
+      "website": "",
+      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10161",
+      "pub_date": "2026-12-08T18:39:43Z"
+    },
+    {
+      "number": "10162",
+      "title": "The Cosmic Ray Connection: From Heliospheric Plasmas to Galaxies and Clusters",
+      "start_date": "2027-02-22",
+      "end_date": "2027-02-25",
+      "location": "Kavli Institute for Theoretical Physics",
+      "website": "https://www.kitp.ucsb.edu/activities/cosmicrays-c27",
+      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10162",
+      "pub_date": "2026-12-08T20:47:06Z"
     }
   ]
 }
