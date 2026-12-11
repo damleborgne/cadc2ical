@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:44:35+00:00",
+  "generated_at": "2026-12-11T20:57:24+00:00",
   "meetings": [
     {
       "number": "7355",
@@ -877,9 +877,9 @@
       "start_date": "2027-06-28",
       "end_date": "2027-07-02",
       "location": "LVR-Landesmuseum Bonn, Germany",
-      "website": "",
+      "website": "https://pulsar2027.info",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10037",
-      "pub_date": "2026-07-14T17:45:23Z"
+      "pub_date": "2026-12-11T15:47:11Z"
     },
     {
       "number": "10038",
@@ -1533,13 +1533,13 @@
     },
     {
       "number": "10111",
-      "title": "Quasars and AGN: Past, Present and Future Conference in Memory of Paul Hewitt",
+      "title": "Quasars and AGN: Past, Present and Future Conference in Memory of Paul Hewett",
       "start_date": "2027-09-06",
       "end_date": "2027-09-10",
       "location": "Institute of Astronomy, University of Cambridge, UK",
       "website": "https://www.ast.cam.ac.uk/events/quasars-and-agn-past-present-and-future",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10111",
-      "pub_date": "2026-12-08T18:40:57Z"
+      "pub_date": "2026-12-11T15:48:11Z"
     },
     {
       "number": "10112",
@@ -1990,6 +1990,26 @@
       "website": "https://www.kitp.ucsb.edu/activities/cosmicrays-c27",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10162",
       "pub_date": "2026-12-08T20:47:06Z"
+    },
+    {
+      "number": "10163",
+      "title": "Evolution of (Exo-)planetary Atmospheres",
+      "start_date": "2028-03-14",
+      "end_date": "2028-03-16",
+      "location": "Potsdam, Germany",
+      "website": "https://meetings.aip.de/e/atmospheres2028",
+      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10163",
+      "pub_date": "2026-12-10T21:03:12Z"
+    },
+    {
+      "number": "10164",
+      "title": "Cosmic Ray in the InterStellar Medium",
+      "start_date": "2027-07-05",
+      "end_date": "2027-07-09",
+      "location": "Grenoble, France",
+      "website": "https://crism2027.sciencesconf.org/",
+      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10164",
+      "pub_date": "2026-12-10T21:06:06Z"
     }
   ]
 }
