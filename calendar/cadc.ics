@@ -9,65 +9,6 @@ X-WR-CALDESC:International astronomy meetings mirrored from the CADC RSS
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:cadc-9942@cadc2ical
-DTSTAMP:20260407T170608Z
-DTSTART;VALUE=DATE:20261109
-DTEND;VALUE=DATE:20261114
-SUMMARY:Illuminating the Cosmos: Chemical Elements in Stars\, Planets\, N
- ebulae\, and Transient Extra-galactic Events
-LOCATION:Max Planck Institute for Astronomy\, Heidelberg
-URL:https://indico.nbi.ku.dk/e/RTII
-DESCRIPTION:CADC meeting #9942\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.gc
- .ca/meetings/9942\nMeeting website: https://indico.nbi.ku.dk/e/RTII
-X-CADC-MEETING-NUMBER:9942
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:cadc-9914@cadc2ical
-DTSTAMP:20260121T160703Z
-DTSTART;VALUE=DATE:20261109
-DTEND;VALUE=DATE:20261114
-SUMMARY:Missing Links in Planet Formation: From Embedded Disks to Planets
-LOCATION:ASIAA\, Taipei\, Taiwan
-URL:https://events.asiaa.sinica.edu.tw/workshop/20261109/
-DESCRIPTION:CADC meeting #9914\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.gc
- .ca/meetings/9914\nMeeting website: https://events.asiaa.sinica.edu.tw/w
- orkshop/20261109/
-X-CADC-MEETING-NUMBER:9914
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:cadc-9924@cadc2ical
-DTSTAMP:20260706T143101Z
-DTSTART;VALUE=DATE:20261109
-DTEND;VALUE=DATE:20261114
-SUMMARY:Workshop : Waves in astrophysical fluids
-LOCATION:Institute of Science and Technology\, Austria
-URL:https://waf-2026.ist.ac.at/
-DESCRIPTION:CADC meeting #9924\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.gc
- .ca/meetings/9924\nMeeting website: https://waf-2026.ist.ac.at/
-X-CADC-MEETING-NUMBER:9924
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:cadc-10004@cadc2ical
-DTSTAMP:20260616T154753Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261114
-SUMMARY:ngVLA International Science Conference 2026
-LOCATION:Sendai SME Activation Center\, Japan
-URL:https://ngvla.nao.ac.jp/ngVLA_Sendai/
-DESCRIPTION:CADC meeting #10004\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
- c.ca/meetings/10004\nMeeting website: https://ngvla.nao.ac.jp/ngVLA_Send
- ai/
-X-CADC-MEETING-NUMBER:10004
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:cadc-10046@cadc2ical
 DTSTAMP:20260802T165206Z
 DTSTART;VALUE=DATE:20261116
