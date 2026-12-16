@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T20:57:01+00:00",
+  "generated_at": "2026-12-16T00:25:04+00:00",
   "meetings": [
     {
       "number": "7355",
@@ -610,16 +610,6 @@
       "website": "https://conferences.uoa.gr/event/126/",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10005",
       "pub_date": "2026-05-15T17:49:05Z"
-    },
-    {
-      "number": "10007",
-      "title": "BRIdge the Disciplines related to Galactic Chemical Evolution (BRIDGCE) School 2026",
-      "start_date": "2026-09-14",
-      "end_date": "2026-09-15",
-      "location": "University of Hertfordshire, Hatfield, United Kingdom",
-      "website": "https://sites.google.com/view/bridgce-herts-2026/the-school",
-      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10007",
-      "pub_date": "2026-05-27T08:17:33Z"
     },
     {
       "number": "10008",
