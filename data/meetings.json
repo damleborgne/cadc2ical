@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:25:27+00:00",
+  "generated_at": "2026-12-17T10:59:23+00:00",
   "meetings": [
     {
       "number": "7355",
@@ -420,16 +420,6 @@
       "website": "https://meetings.iac.es/imbase2027/",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/9972",
       "pub_date": "2026-03-18T14:20:54Z"
-    },
-    {
-      "number": "9978",
-      "title": "Illuminating the Active Universe: Multi-Wavelength and Multi-Messenger Insights into AGN",
-      "start_date": "2026-09-14",
-      "end_date": "2026-09-17",
-      "location": "ESO Headquarters in Garching",
-      "website": "https://indico.global/event/17292/overview",
-      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/9978",
-      "pub_date": "2026-04-07T17:12:01Z"
     },
     {
       "number": "9979",
@@ -2000,6 +1990,36 @@
       "website": "https://crism2027.sciencesconf.org/",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10164",
       "pub_date": "2026-12-10T21:06:06Z"
+    },
+    {
+      "number": "10165",
+      "title": "Asian-Pacific SKA Science Meeting 2027 (APSKA 2027)",
+      "start_date": "2027-05-17",
+      "end_date": "2027-05-21",
+      "location": "Haikou, Hainan, China",
+      "website": "https://conf.koushare.com/conf/Asian-PacificSKASCIENCEMEETING2027",
+      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10165",
+      "pub_date": "2026-12-16T21:57:15Z"
+    },
+    {
+      "number": "10166",
+      "title": "Dynamics Summer Workshop",
+      "start_date": "2027-06-28",
+      "end_date": "2027-07-02",
+      "location": "Institute for Advanced Study, Princeton",
+      "website": "https://www.ias.edu/sns/dynamics-summer-workshop",
+      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10166",
+      "pub_date": "2026-12-16T21:58:25Z"
+    },
+    {
+      "number": "10167",
+      "title": "AstroLake 2027: The Multi-wavelength View of Largest Scale Structures in the Universe",
+      "start_date": "2027-09-06",
+      "end_date": "2027-09-10",
+      "location": "Sesto Calende, Varese, Italy",
+      "website": "https://www.astrolake.org/",
+      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10167",
+      "pub_date": "2026-12-16T22:00:02Z"
     }
   ]
 }

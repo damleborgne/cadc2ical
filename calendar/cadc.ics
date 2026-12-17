@@ -1294,6 +1294,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cadc-10165@cadc2ical
+DTSTAMP:20261216T215715Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270522
+SUMMARY:Asian-Pacific SKA Science Meeting 2027 (APSKA 2027)
+LOCATION:Haikou\, Hainan\, China
+URL:https://conf.koushare.com/conf/Asian-PacificSKASCIENCEMEETING2027
+DESCRIPTION:CADC meeting #10165\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
+ c.ca/meetings/10165\nMeeting website: https://conf.koushare.com/conf/Asi
+ an-PacificSKASCIENCEMEETING2027
+X-CADC-MEETING-NUMBER:10165
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cadc-10101@cadc2ical
 DTSTAMP:20261008T152819Z
 DTSTART;VALUE=DATE:20270524
@@ -1672,6 +1687,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cadc-10166@cadc2ical
+DTSTAMP:20261216T215825Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270703
+SUMMARY:Dynamics Summer Workshop
+LOCATION:Institute for Advanced Study\, Princeton
+URL:https://www.ias.edu/sns/dynamics-summer-workshop
+DESCRIPTION:CADC meeting #10166\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
+ c.ca/meetings/10166\nMeeting website: https://www.ias.edu/sns/dynamics-s
+ ummer-workshop
+X-CADC-MEETING-NUMBER:10166
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cadc-10095@cadc2ical
 DTSTAMP:20261006T165656Z
 DTSTART;VALUE=DATE:20270628
@@ -1952,6 +1982,21 @@ URL:https://sdob13.tls-tautenburg.de/
 DESCRIPTION:CADC meeting #10122\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
  c.ca/meetings/10122\nMeeting website: https://sdob13.tls-tautenburg.de/
 X-CADC-MEETING-NUMBER:10122
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cadc-10167@cadc2ical
+DTSTAMP:20261216T220002Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270911
+SUMMARY:AstroLake 2027: The Multi-wavelength View of Largest Scale Struct
+ ures in the Universe
+LOCATION:Sesto Calende\, Varese\, Italy
+URL:https://www.astrolake.org/
+DESCRIPTION:CADC meeting #10167\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
+ c.ca/meetings/10167\nMeeting website: https://www.astrolake.org/
+X-CADC-MEETING-NUMBER:10167
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
