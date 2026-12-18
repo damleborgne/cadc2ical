@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:59:23+00:00",
+  "generated_at": "2026-12-18T10:35:48+00:00",
   "meetings": [
     {
       "number": "7355",
@@ -40,16 +40,6 @@
       "website": "https://www.mso.anu.edu.au/supernovae-near-and-far/",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/9115",
       "pub_date": "2026-08-31T15:45:11Z"
-    },
-    {
-      "number": "9117",
-      "title": "17th European VLBI Network Symposium and Users' Meeting",
-      "start_date": "2026-09-14",
-      "end_date": "2026-09-18",
-      "location": "Manchester, United Kingdom",
-      "website": "https://www.e-merlin.ac.uk/EVNSymp2026/",
-      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/9117",
-      "pub_date": "2026-02-25T16:23:23Z"
     },
     {
       "number": "9118",
@@ -270,16 +260,6 @@
       "website": "",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/9927",
       "pub_date": "2026-02-25T16:22:22Z"
-    },
-    {
-      "number": "9936",
-      "title": "International Symposium \"Our Non-Stable Universe\", dedicated to the 80th anniversary of the Byurakan Astrophysical Observatory (BAO)",
-      "start_date": "2026-09-14",
-      "end_date": "2026-09-18",
-      "location": "Yerevan, Armenia",
-      "website": "https://www.bao.am/meetings/meetings/BAO80/",
-      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/9936",
-      "pub_date": "2026-02-17T15:48:15Z"
     },
     {
       "number": "9941",
@@ -542,16 +522,6 @@
       "pub_date": "2026-05-04T18:25:38Z"
     },
     {
-      "number": "10000",
-      "title": "Gravity@Prague 2026",
-      "start_date": "2026-09-14",
-      "end_date": "2026-09-18",
-      "location": "Prague, Czech Republic",
-      "website": "https://gravity-prague.fzu.cz/",
-      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10000",
-      "pub_date": "2026-05-11T15:42:36Z"
-    },
-    {
       "number": "10001",
       "title": "Stars On the Run III",
       "start_date": "2026-11-02",
@@ -640,26 +610,6 @@
       "website": "https://tinyurl.com/bgss2027",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10011",
       "pub_date": "2026-06-25T18:56:24Z"
-    },
-    {
-      "number": "10013",
-      "title": "IMPRS Summer School on \"Cosmic Multiplicity: Evolution and Fate of Binary Stars\"",
-      "start_date": "2026-09-14",
-      "end_date": "2026-09-18",
-      "location": "Heidelberg, Germany",
-      "website": "https://www.imprs-hd.mpg.de/Summer-School",
-      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10013",
-      "pub_date": "2026-05-27T08:18:56Z"
-    },
-    {
-      "number": "10014",
-      "title": "BRIdge the Disciplines related to Galactic Chemical Evolution (BRIDGCE) Annual Meeting 2026",
-      "start_date": "2026-09-16",
-      "end_date": "2026-09-18",
-      "location": "University of Hertfordshire, Hatfield, United Kingdom",
-      "website": "https://sites.google.com/view/bridgce-herts-2026/the-meeting",
-      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10014",
-      "pub_date": "2026-05-27T13:56:10Z"
     },
     {
       "number": "10015",
@@ -2020,6 +1970,16 @@
       "website": "https://www.astrolake.org/",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10167",
       "pub_date": "2026-12-16T22:00:02Z"
+    },
+    {
+      "number": "10168",
+      "title": "Reionisation in the Forest",
+      "start_date": "2027-06-21",
+      "end_date": "2027-06-25",
+      "location": "Heidelberg, Germany",
+      "website": "https://sites.google.com/view/reionisation-in-the-forest/home",
+      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10168",
+      "pub_date": "2026-12-17T19:08:03Z"
     }
   ]
 }

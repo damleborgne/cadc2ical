@@ -1629,6 +1629,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cadc-10168@cadc2ical
+DTSTAMP:20261217T190803Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270626
+SUMMARY:Reionisation in the Forest
+LOCATION:Heidelberg\, Germany
+URL:https://sites.google.com/view/reionisation-in-the-forest/home
+DESCRIPTION:CADC meeting #10168\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
+ c.ca/meetings/10168\nMeeting website: https://sites.google.com/view/reio
+ nisation-in-the-forest/home
+X-CADC-MEETING-NUMBER:10168
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cadc-10117@cadc2ical
 DTSTAMP:20261018T175128Z
 DTSTART;VALUE=DATE:20270621
