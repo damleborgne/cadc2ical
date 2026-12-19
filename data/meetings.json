@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:35:48+00:00",
+  "generated_at": "2026-12-19T10:04:47+00:00",
   "meetings": [
     {
       "number": "7355",
@@ -1980,6 +1980,36 @@
       "website": "https://sites.google.com/view/reionisation-in-the-forest/home",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10168",
       "pub_date": "2026-12-17T19:08:03Z"
+    },
+    {
+      "number": "10169",
+      "title": "5th Conference on Astronomy and Astrophysics",
+      "start_date": "2027-07-31",
+      "end_date": "2027-07-04",
+      "location": "Timgad, Batna, Algeria",
+      "website": "https://www.craag.dz/eclipseconf2027/",
+      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10169",
+      "pub_date": "2026-12-18T20:01:34Z"
+    },
+    {
+      "number": "10170",
+      "title": "Streams28: The Population Edition",
+      "start_date": "2028-07-03",
+      "end_date": "2028-07-07",
+      "location": "Copenhagen, Denmark",
+      "website": "https://stellarstreams.org/streams28/",
+      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10170",
+      "pub_date": "2026-12-18T19:10:46Z"
+    },
+    {
+      "number": "10171",
+      "title": "Open SkAI 2027",
+      "start_date": "2027-09-07",
+      "end_date": "2027-09-10",
+      "location": "Chicago, IL",
+      "website": "https://www.openskai-conference.org/",
+      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10171",
+      "pub_date": "2026-12-18T21:14:08Z"
     }
   ]
 }

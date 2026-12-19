@@ -24,21 +24,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:cadc-10034@cadc2ical
-DTSTAMP:20260713T145731Z
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261119
-SUMMARY:Connecting the scales: APEX Synergies with ALMA and Beyond
-LOCATION:Departamento de Astronomía\, Cerro Calán\, Santiago\, Chile
-URL:https://indico.mpifr-bonn.mpg.de/e/apexchile2026
-DESCRIPTION:CADC meeting #10034\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
- c.ca/meetings/10034\nMeeting website: https://indico.mpifr-bonn.mpg.de/e
- /apexchile2026
-X-CADC-MEETING-NUMBER:10034
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:cadc-9991@cadc2ical
 DTSTAMP:20260423T014602Z
 DTSTART;VALUE=DATE:20261116
@@ -51,23 +36,6 @@ DESCRIPTION:CADC meeting #9991\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.gc
  .ca/meetings/9991\nMeeting website: https://www.eso.org/sci/meetings/202
  6/NUCLEI_2026.html
 X-CADC-MEETING-NUMBER:9991
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:cadc-10021@cadc2ical
-DTSTAMP:20260610T175509Z
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261119
-SUMMARY:Rocky Worlds DDT Workshop Data Challenge Results & Rocky Worlds D
- DT Science
-LOCATION:Space Telescope Science Institute in Baltimore\, Maryland\, USA
-URL:https://www.stsci.edu/contents/events/stsci/2026/november/rocky-world
- s-ddt-workshop
-DESCRIPTION:CADC meeting #10021\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
- c.ca/meetings/10021\nMeeting website: https://www.stsci.edu/contents/eve
- nts/stsci/2026/november/rocky-worlds-ddt-workshop
-X-CADC-MEETING-NUMBER:10021
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1867,6 +1835,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cadc-10169@cadc2ical
+DTSTAMP:20261218T200134Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270705
+SUMMARY:5th Conference on Astronomy and Astrophysics
+LOCATION:Timgad\, Batna\, Algeria
+URL:https://www.craag.dz/eclipseconf2027/
+DESCRIPTION:CADC meeting #10169\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
+ c.ca/meetings/10169\nMeeting website: https://www.craag.dz/eclipseconf20
+ 27/
+X-CADC-MEETING-NUMBER:10169
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cadc-10059@cadc2ical
 DTSTAMP:20260814T190124Z
 DTSTART;VALUE=DATE:20270802
@@ -2087,6 +2070,21 @@ URL:https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10139
 DESCRIPTION:CADC meeting #10139\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
  c.ca/meetings/10139
 X-CADC-MEETING-NUMBER:10139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cadc-10171@cadc2ical
+DTSTAMP:20261218T211408Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270911
+SUMMARY:Open SkAI 2027
+LOCATION:Chicago\, IL
+URL:https://www.openskai-conference.org/
+DESCRIPTION:CADC meeting #10171\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
+ c.ca/meetings/10171\nMeeting website: https://www.openskai-conference.or
+ g/
+X-CADC-MEETING-NUMBER:10171
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2326,6 +2324,21 @@ URL:https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10160
 DESCRIPTION:CADC meeting #10160\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
  c.ca/meetings/10160
 X-CADC-MEETING-NUMBER:10160
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cadc-10170@cadc2ical
+DTSTAMP:20261218T191046Z
+DTSTART;VALUE=DATE:20280703
+DTEND;VALUE=DATE:20280708
+SUMMARY:Streams28: The Population Edition
+LOCATION:Copenhagen\, Denmark
+URL:https://stellarstreams.org/streams28/
+DESCRIPTION:CADC meeting #10170\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
+ c.ca/meetings/10170\nMeeting website: https://stellarstreams.org/streams
+ 28/
+X-CADC-MEETING-NUMBER:10170
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
