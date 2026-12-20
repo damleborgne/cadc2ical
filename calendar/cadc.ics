@@ -9,21 +9,6 @@ X-WR-CALDESC:International astronomy meetings mirrored from the CADC RSS
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:cadc-10046@cadc2ical
-DTSTAMP:20260802T165206Z
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261120
-SUMMARY:16th Southeast Asia Astronomy Network Meeting 2026
-LOCATION:Kuala Lumpur\, Malaysia
-URL:https://umevent.um.edu.my/SEAAN2026
-DESCRIPTION:CADC meeting #10046\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
- c.ca/meetings/10046\nMeeting website: https://umevent.um.edu.my/SEAAN202
- 6
-X-CADC-MEETING-NUMBER:10046
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:cadc-9991@cadc2ical
 DTSTAMP:20260423T014602Z
 DTSTART;VALUE=DATE:20261116
@@ -50,22 +35,6 @@ URL:https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/9927
 DESCRIPTION:CADC meeting #9927\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.gc
  .ca/meetings/9927
 X-CADC-MEETING-NUMBER:9927
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:cadc-10038@cadc2ical
-DTSTAMP:20260715T182137Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261120
-SUMMARY:IAU ECRWG Conference — Synergies between Observational and Theo
- retical Astronomy: Results\, Challenges and Future Prospects
-LOCATION:Virtual
-URL:https://sirrah.troja.mff.cuni.cz/~merc/iau_ecrwg_conference.html
-DESCRIPTION:CADC meeting #10038\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
- c.ca/meetings/10038\nMeeting website: https://sirrah.troja.mff.cuni.cz/~
- merc/iau_ecrwg_conference.html
-X-CADC-MEETING-NUMBER:10038
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
