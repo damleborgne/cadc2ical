@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:40:29+00:00",
+  "generated_at": "2026-12-23T11:31:13+00:00",
   "meetings": [
     {
       "number": "7355",
@@ -290,16 +290,6 @@
       "website": "https://ska.kasi.re.kr/meetings/oct-2026-sparcs-xiv",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/9945",
       "pub_date": "2026-04-23T01:38:45Z"
-    },
-    {
-      "number": "9947",
-      "title": "8th LOFAR Data School",
-      "start_date": "2026-09-16",
-      "end_date": "2026-09-23",
-      "location": "ASTRON, Dwingeloo, the Netherlands",
-      "website": "https://acme-lds2026.sciencesconf.org/",
-      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/9947",
-      "pub_date": "2026-02-20T20:52:15Z"
     },
     {
       "number": "9948",
@@ -1212,16 +1202,6 @@
       "pub_date": "2026-09-28T16:44:51Z"
     },
     {
-      "number": "10081",
-      "title": "Probing Dark Matter with Innovations in Stellar and Galactic Dynamics",
-      "start_date": "2027-08-02",
-      "end_date": "2026-09-23",
-      "location": "Santa Barbara, USA",
-      "website": "https://www.kitp.ucsb.edu/activities/DMPROBES27",
-      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10081",
-      "pub_date": "2026-10-02T15:53:38Z"
-    },
-    {
       "number": "10083",
       "title": "From gas accretion to the multiphase ISM: How Stars form in Galaxies",
       "start_date": "2027-06-14",
@@ -1985,11 +1965,11 @@
       "number": "10169",
       "title": "5th Conference on Astronomy and Astrophysics",
       "start_date": "2027-07-31",
-      "end_date": "2027-07-04",
+      "end_date": "2027-08-04",
       "location": "Timgad, Batna, Algeria",
       "website": "https://www.craag.dz/eclipseconf2027/",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10169",
-      "pub_date": "2026-12-18T20:01:34Z"
+      "pub_date": "2026-12-22T19:04:47Z"
     },
     {
       "number": "10170",
