@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:31:47+00:00",
+  "generated_at": "2026-12-25T11:34:15+00:00",
   "meetings": [
     {
       "number": "7355",
@@ -60,16 +60,6 @@
       "website": "https://spaice.esa.int/2026/",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/9121",
       "pub_date": "2025-10-17T15:58:31Z"
-    },
-    {
-      "number": "9126",
-      "title": "AGN on the Beach II: A multi-scale view of jetted AGN",
-      "start_date": "2026-09-21",
-      "end_date": "2026-09-25",
-      "location": "Diani, Kenya",
-      "website": "https://www.jb.man.ac.uk/AGNbeachII/",
-      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/9126",
-      "pub_date": "2026-03-18T14:30:44Z"
     },
     {
       "number": "9132",
@@ -192,16 +182,6 @@
       "pub_date": "2026-01-08T21:59:44Z"
     },
     {
-      "number": "9903",
-      "title": "Charting the future of stellar and exoplanets spectroscopy. A ESO-INAF-OCA conference in honor of Luca Pasquini.",
-      "start_date": "2026-09-21",
-      "end_date": "2026-09-25",
-      "location": "Procchio, Elba Island, Italy",
-      "website": "https://www.eso.org/sci/meetings/2026/CHASES2026.html",
-      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/9903",
-      "pub_date": "2026-01-12T18:46:06Z"
-    },
-    {
       "number": "9910",
       "title": "Potsdam Thinkshop: Clouds over the Havel (XMC-IV)",
       "start_date": "2027-09-06",
@@ -292,16 +272,6 @@
       "pub_date": "2026-04-23T01:38:45Z"
     },
     {
-      "number": "9948",
-      "title": "DISCO: Disks in Context",
-      "start_date": "2026-09-21",
-      "end_date": "2026-09-25",
-      "location": "National Radio Astronomy Observatory, Charlottesville, USA",
-      "website": "https://sites.google.com/view/disksincontext",
-      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/9948",
-      "pub_date": "2026-02-20T20:54:04Z"
-    },
-    {
       "number": "9951",
       "title": "YAGN26 - Young Astronomers on Galactic Nuclei",
       "start_date": "2026-10-26",
@@ -340,16 +310,6 @@
       "website": "https://cospar.uonbi.ac.ke/",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/9960",
       "pub_date": "2026-03-08T16:57:07Z"
-    },
-    {
-      "number": "9962",
-      "title": "Star Formation Fields",
-      "start_date": "2026-09-21",
-      "end_date": "2026-09-25",
-      "location": "Crete",
-      "website": "https://star-formation-fields.univie.ac.at",
-      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/9962",
-      "pub_date": "2026-03-08T16:48:56Z"
     },
     {
       "number": "9965",
@@ -450,16 +410,6 @@
       "website": "https://fys.kuleuven.be/ster/events/conferences/2027/solvay-torino-workshop",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/9988",
       "pub_date": "2026-04-18T15:58:37Z"
-    },
-    {
-      "number": "9989",
-      "title": "HERA 2026: Black holes at different flavours",
-      "start_date": "2026-09-21",
-      "end_date": "2026-09-25",
-      "location": "Bartycka 18, 00-716, Warsaw, Poland",
-      "website": "https://events.camk.edu.pl/event/138/",
-      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/9989",
-      "pub_date": "2026-04-21T15:23:09Z"
     },
     {
       "number": "9991",
