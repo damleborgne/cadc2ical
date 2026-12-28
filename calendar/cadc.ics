@@ -9,21 +9,6 @@ X-WR-CALDESC:International astronomy meetings mirrored from the CADC RSS
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:cadc-9118@cadc2ical
-DTSTAMP:20251015T230304Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261128
-SUMMARY:IAU Symposium 411: Star Clusters as Guides to Galaxies: Synergies
-  and New Developments from Space and Ground-Based Surveys
-LOCATION:San Carlos de Bariloche\, Argentina
-URL:https://iaus411.fcaglp.unlp.edu.ar/
-DESCRIPTION:CADC meeting #9118\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.gc
- .ca/meetings/9118\nMeeting website: https://iaus411.fcaglp.unlp.edu.ar/
-X-CADC-MEETING-NUMBER:9118
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:cadc-10068@cadc2ical
 DTSTAMP:20260831T155237Z
 DTSTART;VALUE=DATE:20261125
