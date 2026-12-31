@@ -933,6 +933,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cadc-10173@cadc2ical
+DTSTAMP:20261231T002031Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270412
+SUMMARY:The 4th HUBS Workshop
+LOCATION:Suzhou\, China
+URL:https://conf.koushare.com/conf/hubs2027/
+DESCRIPTION:CADC meeting #10173\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
+ c.ca/meetings/10173\nMeeting website: https://conf.koushare.com/conf/hub
+ s2027/
+X-CADC-MEETING-NUMBER:10173
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cadc-9952@cadc2ical
 DTSTAMP:20260225T161511Z
 DTSTART;VALUE=DATE:20270411
@@ -1197,6 +1212,21 @@ DESCRIPTION:CADC meeting #10165\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
  c.ca/meetings/10165\nMeeting website: https://conf.koushare.com/conf/Asi
  an-PacificSKASCIENCEMEETING2027
 X-CADC-MEETING-NUMBER:10165
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cadc-10172@cadc2ical
+DTSTAMP:20261231T001905Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270522
+SUMMARY:The 3rd Plasma Astrophysics School and Workshop (PASW27)
+LOCATION:Quy Nhon\, Viet Nam
+URL:https://icisequynhon.com/conferences/2027/pasw27/index.html
+DESCRIPTION:CADC meeting #10172\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
+ c.ca/meetings/10172\nMeeting website: https://icisequynhon.com/conferenc
+ es/2027/pasw27/index.html
+X-CADC-MEETING-NUMBER:10172
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2263,6 +2293,20 @@ DESCRIPTION:CADC meeting #10170\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
  c.ca/meetings/10170\nMeeting website: https://stellarstreams.org/streams
  28/
 X-CADC-MEETING-NUMBER:10170
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cadc-10124@cadc2ical
+DTSTAMP:20261019T171349Z
+DTSTART;VALUE=DATE:20281230
+DTEND;VALUE=DATE:20290101
+SUMMARY:HAA meetings testing
+LOCATION:HAA
+URL:https://example.com/link1
+DESCRIPTION:CADC meeting #10124\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
+ c.ca/meetings/10124\nMeeting website: https://example.com/link1
+X-CADC-MEETING-NUMBER:10124
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:55:19+00:00",
+  "generated_at": "2026-12-31T12:22:46+00:00",
   "meetings": [
     {
       "number": "7355",
@@ -1940,6 +1940,26 @@
       "website": "https://www.openskai-conference.org/",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10171",
       "pub_date": "2026-12-18T21:14:08Z"
+    },
+    {
+      "number": "10172",
+      "title": "The 3rd Plasma Astrophysics School and Workshop (PASW27)",
+      "start_date": "2027-05-17",
+      "end_date": "2027-05-21",
+      "location": "Quy Nhon, Viet Nam",
+      "website": "https://icisequynhon.com/conferences/2027/pasw27/index.html",
+      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10172",
+      "pub_date": "2026-12-31T00:19:05Z"
+    },
+    {
+      "number": "10173",
+      "title": "The 4th HUBS Workshop",
+      "start_date": "2027-04-07",
+      "end_date": "2027-04-11",
+      "location": "Suzhou, China",
+      "website": "https://conf.koushare.com/conf/hubs2027/",
+      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10173",
+      "pub_date": "2026-12-31T00:20:31Z"
     }
   ]
 }
