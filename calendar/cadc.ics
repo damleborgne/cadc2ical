@@ -2165,14 +2165,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cadc-10146@cadc2ical
-DTSTAMP:20261124T155957Z
+DTSTAMP:20261231T211825Z
 DTSTART;VALUE=DATE:20271003
 DTEND;VALUE=DATE:20271009
 SUMMARY:Physical Processes in the Variable and Transient Universe
 LOCATION:Sala Consiliare\, Fabriano (Ancona)\, Italy
-URL:https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10146
+URL:https://sites.google.com/unicam.it/astromarche4/overview
 DESCRIPTION:CADC meeting #10146\nhttps://www.cadc-ccda.hia-iha.nrc-cnrc.g
- c.ca/meetings/10146
+ c.ca/meetings/10146\nMeeting website: https://sites.google.com/unicam.it
+ /astromarche4/overview
 X-CADC-MEETING-NUMBER:10146
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

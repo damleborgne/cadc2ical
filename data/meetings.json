@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:22:46+00:00",
+  "generated_at": "2027-01-01T12:52:07+00:00",
   "meetings": [
     {
       "number": "7355",
@@ -302,16 +302,6 @@
       "pub_date": "2026-03-03T23:31:02Z"
     },
     {
-      "number": "9960",
-      "title": "Mineral and Material Sciences for Space Exploration",
-      "start_date": "2026-09-20",
-      "end_date": "2026-10-02",
-      "location": "Nairobi, Kenya",
-      "website": "https://cospar.uonbi.ac.ke/",
-      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/9960",
-      "pub_date": "2026-03-08T16:57:07Z"
-    },
-    {
       "number": "9965",
       "title": "The Interstellar Institute #8 - from milli to Mega parsec",
       "start_date": "2026-09-21",
@@ -330,16 +320,6 @@
       "website": "https://iram-institute.org/science-portal/events/interferometry-school/13th-iram-interferometry-school-2026/",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/9967",
       "pub_date": "2026-03-11T15:32:05Z"
-    },
-    {
-      "number": "9971",
-      "title": "LSST@Europe8",
-      "start_date": "2026-09-28",
-      "end_date": "2026-10-02",
-      "location": "Budapest, Hungary",
-      "website": "https://lsst-europe8.hu/index.php",
-      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/9971",
-      "pub_date": "2026-03-18T14:23:50Z"
     },
     {
       "number": "9972",
@@ -570,16 +550,6 @@
       "website": "https://connect-the-dots.www3.mpia.de/",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10016",
       "pub_date": "2026-06-05T16:42:46Z"
-    },
-    {
-      "number": "10017",
-      "title": "MATISSE Science Days",
-      "start_date": "2026-09-29",
-      "end_date": "2026-10-02",
-      "location": "Budapest, Hungary",
-      "website": "https://vlti-ec.konkoly.hu/matisse2026/",
-      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10017",
-      "pub_date": "2026-06-05T16:43:33Z"
     },
     {
       "number": "10018",
@@ -1687,9 +1657,9 @@
       "start_date": "2027-10-03",
       "end_date": "2027-10-08",
       "location": "Sala Consiliare, Fabriano (Ancona), Italy",
-      "website": "",
+      "website": "https://sites.google.com/unicam.it/astromarche4/overview",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/10146",
-      "pub_date": "2026-11-24T15:59:57Z"
+      "pub_date": "2026-12-31T21:18:25Z"
     },
     {
       "number": "10147",
