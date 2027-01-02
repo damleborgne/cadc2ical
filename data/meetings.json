@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:52:07+00:00",
+  "generated_at": "2027-01-02T11:31:17+00:00",
   "meetings": [
     {
       "number": "7355",
@@ -310,16 +310,6 @@
       "website": "https://interstellarinstitute.org/II8",
       "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/9965",
       "pub_date": "2026-03-11T15:29:09Z"
-    },
-    {
-      "number": "9967",
-      "title": "13th IRAM Millimeter Interferometry School",
-      "start_date": "2026-09-28",
-      "end_date": "2026-10-03",
-      "location": "Hotel Mercure Centre Porte des Alpes in Grenoble/France",
-      "website": "https://iram-institute.org/science-portal/events/interferometry-school/13th-iram-interferometry-school-2026/",
-      "cadc_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/9967",
-      "pub_date": "2026-03-11T15:32:05Z"
     },
     {
       "number": "9972",
